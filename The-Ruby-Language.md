@@ -5,3 +5,5 @@ These books cover the Ruby programming language and related tools.
 
 #### Ruby Pocket Reference 2nd Edition (Michael Fitzgerald)
 ![](https://images-na.ssl-images-amazon.com/images/I/51FlRmxu-4L._AC_UL115_.jpg)
+
+Reviewed by [Ian Bruntlett](https://www.accu.org/bookreviews/2016/bruntlett_1914/)
