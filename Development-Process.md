@@ -6,6 +6,7 @@ This book contains a variety of essays and includes such classics as No Silver B
 
 #### Release It! Design and Deploy Production-Ready Software (Michael T. Nygard)
 ![](http://ia600609.us.archive.org/view_archive.php?archive=/19/items/olcovers74/olcovers74-M.zip&file=743624-M.jpg)
+
 Reviewed by: [Chris Oldwood](https://www.accu.org/bookreviews/2014/oldwood_1889/)
 
 Whilst there are many books on the aspects of writing and testing code there are precious few that cover how that gets deployed and supported once in production. The case studies provide a sobering view of what happens once your code hits the real world.
