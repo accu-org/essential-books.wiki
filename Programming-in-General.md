@@ -22,7 +22,6 @@ Reviewed by: [Roger Orr](https://www.accu.org/bookreviews/2002/orr_1773/) and [J
 Refactoring is the art of improving the design of a codebase whilst maintaining its existing behaviour so that future changes are easier. This books details many different types of refactorings with help on when they are most effective.
 
 #### Working Effectively with Legacy Code (Michael Feathers)
-Reviewed by: 
 
 Making changes in any codebase, whether old or new, is far more difficult when there are no existing tests to work with. This book teaches you how to tame such a beast and provides various techniques on how to get tests around code that was never originally designed to be unit tested.
 
