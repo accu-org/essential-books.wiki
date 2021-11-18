@@ -12,10 +12,12 @@ The wiki has been divided into a number of different sections. Whilst any attemp
 
 ##### Technology Specific (Languages)
 
+* [The C Language](wiki/The-C-Language)
 * [The C++ Language](wiki/The-CPlusPlus-Language)
 * [The C# Language](wiki/The-CSharp-Language)
 * [The Java Language](wiki/The-Java-Language)
 * [The JavaScript Language](wiki/The-JavaScript-Language)
+* [The Python Language](wiki/The-Python-Language)
 * [The Ruby Language](wiki/The-Ruby-Language)
 
 ##### Technology Specific (Operating Systems)
